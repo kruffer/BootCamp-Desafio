@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\kaior\OneDrive\Área de Trabalho\POO\.metadata\.plugins\org.eclipse.jdt.core
+684999063.index
+1865797976.index
+3218895166.index
